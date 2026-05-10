@@ -3,6 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    
 } 
 
 /* body{
@@ -13,7 +14,7 @@
 :root {
     --primary-color:#edf2fc;
     --secondary-color:#212121;
-    --orange-color:rgb(255,72,0);
+    --orange-color:rgb(255,72,1);
     --text:#222;
     --bg:white;
 }

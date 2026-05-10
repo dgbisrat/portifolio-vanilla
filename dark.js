@@ -17,5 +17,5 @@ toggle.addEventListener('click', function(){
 
         toggle.src = 'iconss/moon.png'
     }
-})
+});
 
